@@ -1,0 +1,175 @@
+/* --- SÉLECTEURS D'ÉLÉMENTS (Le plus général) --- */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8;
+  color: #333;
+}
+
+/* --- SÉLECTEURS DE CLASSES (Design commun) --- */
+.container {
+  background: white;
+  width: 500px;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.text-center { text-align: center; }
+text-justify {
+  text-align: center; /* On repasse en centre, c'est plus joli pour une courte bio */
+  line-height: 1.6;   /* On donne de l'air entre les lignes */
+  margin: 20px 0;     /* On ajoute de l'espace en haut et en bas */
+}
+
+/* On s'assure que le paragraphe prend toute la largeur disponible dans la carte */
+p {
+  width: 100%;
+  font-size: 18px;    /* On l'agrandit un tout petit peu pour la lisibilité */
+}
+
+.img-circle {
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* --- SÉLECTEURS D'ID (Unique et très spécifique) --- */
+#profile-picture {
+  width: 150px;
+  height: 150px;
+  border: 3px solid #e60073;
+}
+
+/* --- SÉLECTEURS DE DESCENDANTS --- */
+/* On cible les liens UNIQUEMENT à l'intérieur de nos réseaux sociaux */
+#social-links li {
+  display: inline; /* Met la liste à l'horizontale */
+  margin: 0 10px;
+}
+
+#social-links a {
+  color: #e60073;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+#social-links a:hover {
+  color: #333;
+}
+.list-inline {
+  list-style: none; /* Enlève les points noirs */
+  padding: 0;       /* Aligne parfaitement au centre */
+}
+
+.list-inline li {
+  display: inline-block;
+  margin: 0 10px;
+}
+/* --- RESPONSIVE DESIGN --- */
+
+/* Écrans de taille moyenne (Tablettes) */
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+
+/* Petits écrans (Grands téléphones) */
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+  }
+}
+
+/* Très petits écrans (Téléphones standards) */
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+  
+  /* Astuce : on réduit un peu la photo sur mobile */
+  #profile-picture {
+    width: 120px;
+  }
+}
+/* --- LE DESIGN DES CARTES --- */
+
+/* On met un fond gris très léger sur toute la page pour faire ressortir le blanc */
+body {
+  background-color: #f7f7f7;
+  color: #333;
+  margin: 0;
+}
+
+/* Le container qui centre tes cartes */
+.container {
+  width: 700px;
+  margin: 40px auto; /* 40px d'espace en haut et centrage automatique sur les côtés */
+}
+
+/* Le style des cartes blanches */
+.card-white {
+  background-color: white;
+  padding: 40px;
+  margin-bottom: 20px;
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.1); /* L'ombre élégante */
+  border-radius: 4px;
+  text-align: center;
+}
+
+/* Petit bonus : l'effet au survol de la souris */
+.card-white:hover {
+  box-shadow: 0px 15px 35px rgba(0,0,0,0.15);
+  transform: translateY(-2px);
+  transition: all 0.3s ease;
+}
+.card-white:hover {
+  box-shadow: 0px 15px 35px rgba(0,0,0,0.15);
+  transform: translateY(-5px);
+}
+/* --- DESIGN DES ÉLÉMENTS SPÉCIFIQUES --- */
+
+/* La photo de profil : on force la taille et on arrondit */
+#profile-picture {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Le bouton bleu */
+.btn-blue {
+  background-color: #6B72E1;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 4px;
+  text-decoration: none;
+  display: inline-block; /* Très important pour que les marges fonctionnent */
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-blue:hover {
+  background-color: #4A51C5;
+  color: white;
+}
+
+/* La liste horizontale (réutilisable pour Passions et Réseaux) */
+.list-inline {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.list-inline li {
+  display: inline-block;
+  padding: 0 15px;
+}
+
+/* On stylise les liens à l'intérieur des listes */
+.list-inline a {
+  text-decoration: none;
+  color: #e60073;
+  font-weight: bold;
+}
